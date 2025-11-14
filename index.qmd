@@ -1,0 +1,26 @@
+---
+title: "反射率の正規化レポート"
+format:
+  html:
+    theme: cosmo
+    toc: true
+lang: ja
+---
+
+# はじめに
+
+これは Quarto を使ったテストレポートです。
+
+# 正規化の定義
+
+反射率の正規化スペクトルは次の式で定義します。
+
+$$
+S_{\text{norm}}(\lambda)
+  = \frac{S_{\text{meas}}(\lambda) - S_0(\lambda)}
+         {S_{100}(\lambda) - S_0(\lambda)}
+$$
+
+# まとめ
+
+これは最初のテストページです。
